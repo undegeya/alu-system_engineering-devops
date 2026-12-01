@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Start Apache so the container serves the web page.
+service apache2 start
